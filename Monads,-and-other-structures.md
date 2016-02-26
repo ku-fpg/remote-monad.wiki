@@ -47,6 +47,20 @@ throw :: E -> R (a + E)
 catch :: R a -> (E -> R a) -> R a
 ```
 
+### Loop
+
+```.haskell
+many :: R a -> R [a]
+````
+
+
+```.haskell
+loop :: R () -> R ()
+````
+
+
+
+
 
 
 
