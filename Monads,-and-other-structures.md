@@ -53,10 +53,18 @@ catch :: R a -> (E -> R a) -> R a
 many :: R a -> R [a]
 ````
 
-
 ```.haskell
 loop :: R () -> R ()
 ````
+
+### Choice
+
+```.haskell
+ife :: R (E Bool) -> R a -> R a -> R a
+````
+
+
+
 
 
 
